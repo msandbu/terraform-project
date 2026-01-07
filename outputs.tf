@@ -1,0 +1,6 @@
+# Add your outputs here
+# Example:
+# output "resource_id" {
+#   description = "ID of the created resource"
+#   value       = aws_resource.example.id
+# }
